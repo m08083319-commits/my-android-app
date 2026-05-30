@@ -1,0 +1,9 @@
+{
+  "appId": "com.alpha.systemawakening",
+  "appName": "SYSTEM AWAKENING",
+  "webDir": "out",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
